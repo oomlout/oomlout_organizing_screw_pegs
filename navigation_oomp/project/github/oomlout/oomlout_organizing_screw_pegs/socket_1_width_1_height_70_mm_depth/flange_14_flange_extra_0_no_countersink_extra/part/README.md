@@ -1,0 +1,3 @@
+# 3D files
+
+- [3dpr.stl](../../../../../../../../parts/project_github_oomlout_oomlout_organizing_screw_pegs_socket_1_width_1_height_70_mm_depth_flange_14_flange_extra_0_no_countersink_extra/3dpr.stl)
